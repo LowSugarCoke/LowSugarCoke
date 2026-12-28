@@ -52,13 +52,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/LowSugarCoke/LowSugarCoke/master/profile-summary-card-output/bear/4-productive-time.svg)
-```
-
-    
